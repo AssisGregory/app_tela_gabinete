@@ -1,0 +1,11 @@
+﻿{
+  "permissions": {
+    "deny": [
+      "Read(../app-original/**/*.exe)",
+      "Read(../app-original/**/*.dll)",
+      "Read(../app-original/**/*.asar)",
+      "Read(../app-original/**/node_modules/**)",
+      "Read(**/*.log)"
+    ]
+  }
+}

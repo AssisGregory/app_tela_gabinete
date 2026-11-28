@@ -1,0 +1,8 @@
+﻿{
+  "mcpServers": {
+    "rea": {
+      "command": "npx.cmd",
+      "args": ["-y", "rea-agents", "mcp"]
+    }
+  }
+}
